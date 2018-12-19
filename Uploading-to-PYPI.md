@@ -12,7 +12,7 @@
 **Step-4**: Go to your home directory and create the following file:
 -	Filename .pypirc
 -	Contents:
-
+```yaml
     [distutils]
     index-servers =
         pypi
@@ -20,7 +20,8 @@
     [pypi]
     repository:https://upload.pypi.org/legacy/
     username: <username>
-    password: <pass>
+    password: <password>
+```
 
 **Step-5**: Now there are two sites that you can upload your package too. There is the main index and the testing index. For this tutorial I will be uploading to the main index. Please make sure that the package that you want to upload does not already have its name taken by someone else on the main index, a simple search should answer this question. Do the following in order to upload your package:
 -	Type: python -m twine upload dist/*
